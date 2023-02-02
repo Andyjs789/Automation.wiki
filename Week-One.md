@@ -10,5 +10,7 @@
 - **Keyword**  
   - Specific words that are used to construct instructions.  
   *EX: If, While, For*  
-
-# **Python**  
+- **Syntax**  
+  - The rules of how to express things in that language.  
+- **Semantics**  
+  - The intended meaning or logic of coded statements. 
